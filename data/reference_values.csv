@@ -1,0 +1,12 @@
+analyte,mrl_ngL,mcl_ngL,mclg_ngL,health_ref_conc_ngL,rfd_mg_kg_day,csf_per_mg_kg_day,critical_effect,source_doc,basis_note
+PFOA,4,4.0,0,,3e-08,29300,Decreased anti-tetanus/anti-diphtheria antibodies in children; decreased infant birth weight; increased cholesterol. Cancer: kidney (human epidemiology),EPA 815-R-24-006 (Apr 2024) Table ES-1,MCL 2024 NPDWR; EPA proposed May 2026 to UPHOLD. CSF published as 0.0293 per (ng/kg-d) = 2.93e4 per (mg/kg-d)
+PFOS,4,4.0,0,,1e-07,39.5,Decreased infant birth weight; immune and hepatic effects. Cancer: hepatocellular adenomas/carcinomas (rat bioassay),EPA 815-R-24-007 (Apr 2024) Table ES-1,MCL 2024 NPDWR; EPA proposed May 2026 to UPHOLD
+PFHxS,3,10.0,10,,,,Thyroid effects,2024 Final PFAS NPDWR,MCL 2024 NPDWR; EPA proposed May 2026 to RESCIND
+PFNA,4,10.0,10,,,,Developmental effects,2024 Final PFAS NPDWR,MCL 2024 NPDWR; EPA proposed May 2026 to RESCIND
+HFPO-DA,5,10.0,10,,,,Liver effects,2024 Final PFAS NPDWR,GenX; MCL 2024 NPDWR; EPA proposed May 2026 to RESCIND
+PFBS,3,,,2000.0,,,Thyroid effects,2024 Final PFAS NPDWR,No individual MCL; HBWC 2 ug/L; enters the Hazard Index (proposed rescission)
+PFBA,5,,,6000.0,0.001,,"Thyroid, developmental",2024 USGS HBSL / EPA IRIS,USGS HBSL 6 ug/L; chronic RfD 1e-3 mg/kg-d
+PFHxA,3,,,3000.0,0.0005,,Developmental,2024 USGS HBSL / EPA IRIS,USGS HBSL 3 ug/L; sub/chronic RfD 5e-4 mg/kg-d
+PFPeA,3,,,,,,Not established,-,No federal reference value as of July 2026
+6:2 FTS,5,,,,0.0002,,Not established,2024 HH Toxicity Value Assessment,Chronic RfD 2e-4 mg/kg-d
+lithium,9000,,,10000.0,0.002,,"Adverse effects in patients given lithium therapeutically (thyroid, renal, neurological)","EPA PPRTV EPA/690/R-08/016F (2008), via CCL5 / UCMR5","PROVISIONAL value - lowest tier of EPA's toxicity-value hierarchy, no IRIS entry. HRL 10 ug/L"
